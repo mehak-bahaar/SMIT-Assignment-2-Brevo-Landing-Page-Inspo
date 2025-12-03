@@ -41,7 +41,7 @@ relying on modern layout systems like Flexbox or Grid.
 assignment-2-brevo/
 │
 ├── index.html      # Main structure of the page
-├── style.css       # External stylesheet containing all design rules
+├── styles.css       # External stylesheet containing all design rules
 └── README.md       # Project documentation
 ```
 
@@ -49,12 +49,12 @@ assignment-2-brevo/
 
 1. Clone this repository:
 ```bash
-git clone [https://github.com/mehak-bahaar/assignment-2-brevo-landing-page.git](https://github.com/mehak-bahaar/assignment-2-brevo.git)
+git clone [https://github.com/mehak-bahaar/SMIT-Assignment-2-Brevo-Landing-Page-Inspo.git](https://github.com/mehak-bahaar/SMIT-Assignment-2-Brevo-Landing-Page-Inspo.git)
 ```
 
 2. Navigate to the project folder:
 ```bash
-cd assignment-2-brevo
+cd SMIT-Assignment-2-Brevo-Landing-Page-Inspo
 ```
 
 3. Open the project:
